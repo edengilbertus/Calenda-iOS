@@ -16,6 +16,28 @@
 		2273CD8C2F50473B00D3B344 /* calendaTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2273CD8B2F50473B00D3B344 /* calendaTests.swift */; };
 		2273CD962F50473B00D3B344 /* calendaUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2273CD952F50473B00D3B344 /* calendaUITests.swift */; };
 		2273CD982F50473B00D3B344 /* calendaUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2273CD972F50473B00D3B344 /* calendaUITestsLaunchTests.swift */; };
+		FBA100012F50473700D3B344 /* AppColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAA100012F50473700D3B344 /* AppColors.swift */; };
+		FBA200012F50473700D3B344 /* TaskItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAA200012F50473700D3B344 /* TaskItem.swift */; };
+		FBA300012F50473700D3B344 /* ReminderItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAA300012F50473700D3B344 /* ReminderItem.swift */; };
+		FBA400012F50473700D3B344 /* CalendarEventItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAA400012F50473700D3B344 /* CalendarEventItem.swift */; };
+		FBA500012F50473700D3B344 /* CalendarDay.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAA500012F50473700D3B344 /* CalendarDay.swift */; };
+		FBA600012F50473700D3B344 /* CalendaViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAA600012F50473700D3B344 /* CalendaViewModel.swift */; };
+		FBA700012F50473700D3B344 /* CalendaRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAA700012F50473700D3B344 /* CalendaRootView.swift */; };
+		FBA800012F50473700D3B344 /* TodayScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAA800012F50473700D3B344 /* TodayScreen.swift */; };
+		FBA900012F50473700D3B344 /* CalendarScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAA900012F50473700D3B344 /* CalendarScreen.swift */; };
+		FBB100012F50473700D3B344 /* DateHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAB100012F50473700D3B344 /* DateHeader.swift */; };
+		FBB200012F50473700D3B344 /* TaskCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAB200012F50473700D3B344 /* TaskCard.swift */; };
+		FBB300012F50473700D3B344 /* ReminderCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAB300012F50473700D3B344 /* ReminderCard.swift */; };
+		FBB400012F50473700D3B344 /* AvatarGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAB400012F50473700D3B344 /* AvatarGroup.swift */; };
+		FBB500012F50473700D3B344 /* TabSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAB500012F50473700D3B344 /* TabSection.swift */; };
+		FBB600012F50473700D3B344 /* MonthSelector.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAB600012F50473700D3B344 /* MonthSelector.swift */; };
+		FBB700012F50473700D3B344 /* TimeSlotItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAB700012F50473700D3B344 /* TimeSlotItem.swift */; };
+		FBB800012F50473700D3B344 /* DayScheduleCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAB800012F50473700D3B344 /* DayScheduleCard.swift */; };
+		FBB900012F50473700D3B344 /* AddTaskSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAB900012F50473700D3B344 /* AddTaskSheet.swift */; };
+		FBC100012F50473700D3B344 /* EditTaskSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAC100012F50473700D3B344 /* EditTaskSheet.swift */; };
+		FBC200012F50473700D3B344 /* AddEventSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAC200012F50473700D3B344 /* AddEventSheet.swift */; };
+		FBC300012F50473700D3B344 /* EditEventSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAC300012F50473700D3B344 /* EditEventSheet.swift */; };
+		FBC400012F50473700D3B344 /* AddReminderSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAC400012F50473700D3B344 /* AddReminderSheet.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -48,6 +70,28 @@
 		2273CD912F50473B00D3B344 /* calendaUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = calendaUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		2273CD952F50473B00D3B344 /* calendaUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = calendaUITests.swift; sourceTree = "<group>"; };
 		2273CD972F50473B00D3B344 /* calendaUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = calendaUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		FAA100012F50473700D3B344 /* AppColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppColors.swift; sourceTree = "<group>"; };
+		FAA200012F50473700D3B344 /* TaskItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskItem.swift; sourceTree = "<group>"; };
+		FAA300012F50473700D3B344 /* ReminderItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderItem.swift; sourceTree = "<group>"; };
+		FAA400012F50473700D3B344 /* CalendarEventItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarEventItem.swift; sourceTree = "<group>"; };
+		FAA500012F50473700D3B344 /* CalendarDay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarDay.swift; sourceTree = "<group>"; };
+		FAA600012F50473700D3B344 /* CalendaViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendaViewModel.swift; sourceTree = "<group>"; };
+		FAA700012F50473700D3B344 /* CalendaRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendaRootView.swift; sourceTree = "<group>"; };
+		FAA800012F50473700D3B344 /* TodayScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayScreen.swift; sourceTree = "<group>"; };
+		FAA900012F50473700D3B344 /* CalendarScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarScreen.swift; sourceTree = "<group>"; };
+		FAB100012F50473700D3B344 /* DateHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateHeader.swift; sourceTree = "<group>"; };
+		FAB200012F50473700D3B344 /* TaskCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskCard.swift; sourceTree = "<group>"; };
+		FAB300012F50473700D3B344 /* ReminderCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderCard.swift; sourceTree = "<group>"; };
+		FAB400012F50473700D3B344 /* AvatarGroup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AvatarGroup.swift; sourceTree = "<group>"; };
+		FAB500012F50473700D3B344 /* TabSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabSection.swift; sourceTree = "<group>"; };
+		FAB600012F50473700D3B344 /* MonthSelector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonthSelector.swift; sourceTree = "<group>"; };
+		FAB700012F50473700D3B344 /* TimeSlotItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeSlotItem.swift; sourceTree = "<group>"; };
+		FAB800012F50473700D3B344 /* DayScheduleCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayScheduleCard.swift; sourceTree = "<group>"; };
+		FAB900012F50473700D3B344 /* AddTaskSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddTaskSheet.swift; sourceTree = "<group>"; };
+		FAC100012F50473700D3B344 /* EditTaskSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditTaskSheet.swift; sourceTree = "<group>"; };
+		FAC200012F50473700D3B344 /* AddEventSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddEventSheet.swift; sourceTree = "<group>"; };
+		FAC300012F50473700D3B344 /* EditEventSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditEventSheet.swift; sourceTree = "<group>"; };
+		FAC400012F50473700D3B344 /* AddReminderSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddReminderSheet.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -100,6 +144,10 @@
 			children = (
 				2273CD752F50473700D3B344 /* calendaApp.swift */,
 				2273CD772F50473700D3B344 /* ContentView.swift */,
+				FC0100012F50473700D3B344 /* Theme */,
+				FC0200012F50473700D3B344 /* Models */,
+				FC0300012F50473700D3B344 /* ViewModels */,
+				FC0400012F50473700D3B344 /* Views */,
 				2273CD792F50473A00D3B344 /* Assets.xcassets */,
 				2273CD7E2F50473A00D3B344 /* Persistence.swift */,
 				2273CD802F50473A00D3B344 /* calenda.xcdatamodeld */,
@@ -131,6 +179,72 @@
 				2273CD972F50473B00D3B344 /* calendaUITestsLaunchTests.swift */,
 			);
 			path = calendaUITests;
+			sourceTree = "<group>";
+		};
+		FC0100012F50473700D3B344 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				FAA100012F50473700D3B344,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		FC0200012F50473700D3B344 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				FAA200012F50473700D3B344,
+				FAA300012F50473700D3B344,
+				FAA400012F50473700D3B344,
+				FAA500012F50473700D3B344,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		FC0300012F50473700D3B344 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				FAA600012F50473700D3B344,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		FC0500012F50473700D3B344 /* Screens */ = {
+			isa = PBXGroup;
+			children = (
+				FAA800012F50473700D3B344,
+				FAA900012F50473700D3B344,
+			);
+			path = Screens;
+			sourceTree = "<group>";
+		};
+		FC0600012F50473700D3B344 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				FAB100012F50473700D3B344,
+				FAB200012F50473700D3B344,
+				FAB300012F50473700D3B344,
+				FAB400012F50473700D3B344,
+				FAB500012F50473700D3B344,
+				FAB600012F50473700D3B344,
+				FAB700012F50473700D3B344,
+				FAB800012F50473700D3B344,
+				FAB900012F50473700D3B344,
+				FAC100012F50473700D3B344,
+				FAC200012F50473700D3B344,
+				FAC300012F50473700D3B344,
+				FAC400012F50473700D3B344,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		FC0400012F50473700D3B344 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				FAA700012F50473700D3B344,
+				FC0500012F50473700D3B344,
+				FC0600012F50473700D3B344,
+			);
+			path = Views;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -267,6 +381,28 @@
 				2273CD7F2F50473A00D3B344 /* Persistence.swift in Sources */,
 				2273CD782F50473700D3B344 /* ContentView.swift in Sources */,
 				2273CD762F50473700D3B344 /* calendaApp.swift in Sources */,
+				FBA100012F50473700D3B344 /* AppColors.swift in Sources */,
+				FBA200012F50473700D3B344 /* TaskItem.swift in Sources */,
+				FBA300012F50473700D3B344 /* ReminderItem.swift in Sources */,
+				FBA400012F50473700D3B344 /* CalendarEventItem.swift in Sources */,
+				FBA500012F50473700D3B344 /* CalendarDay.swift in Sources */,
+				FBA600012F50473700D3B344 /* CalendaViewModel.swift in Sources */,
+				FBA700012F50473700D3B344 /* CalendaRootView.swift in Sources */,
+				FBA800012F50473700D3B344 /* TodayScreen.swift in Sources */,
+				FBA900012F50473700D3B344 /* CalendarScreen.swift in Sources */,
+				FBB100012F50473700D3B344 /* DateHeader.swift in Sources */,
+				FBB200012F50473700D3B344 /* TaskCard.swift in Sources */,
+				FBB300012F50473700D3B344 /* ReminderCard.swift in Sources */,
+				FBB400012F50473700D3B344 /* AvatarGroup.swift in Sources */,
+				FBB500012F50473700D3B344 /* TabSection.swift in Sources */,
+				FBB600012F50473700D3B344 /* MonthSelector.swift in Sources */,
+				FBB700012F50473700D3B344 /* TimeSlotItem.swift in Sources */,
+				FBB800012F50473700D3B344 /* DayScheduleCard.swift in Sources */,
+				FBB900012F50473700D3B344 /* AddTaskSheet.swift in Sources */,
+				FBC100012F50473700D3B344 /* EditTaskSheet.swift in Sources */,
+				FBC200012F50473700D3B344 /* AddEventSheet.swift in Sources */,
+				FBC300012F50473700D3B344 /* EditEventSheet.swift in Sources */,
+				FBC400012F50473700D3B344 /* AddReminderSheet.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
